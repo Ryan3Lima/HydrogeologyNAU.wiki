@@ -12,7 +12,7 @@ Infiltrated water enters the **vadose zone** (or the **unsaturated Zone**, where
 
 The combination of evaporation from small water bodies, the ground surface, and the shallow soil, as well as the water **transpired** through the pores of plants during photosynthesis and plant respiration, together comprise what we call **Evapotranspiration** or **ET**   
 
-"Climate aridity is defined based on the ratio of annual precipitation (P) and the **Potential evapotranspiration** (**PET**) of a local. PET is the amount of water that *could* be evapotranspired if there was an unlimited supply of water in the soil. PET is higher in areas with higher temperatures, lower humidity, and higher wind speeds. The level of aridity is defined by the **Aridity Index** (AI) which is the amount of precipitation divided by the potential evapotranspiration
+>"Climate aridity is defined based on the ratio of annual precipitation (P) and the **Potential evapotranspiration** (**PET**) of a local. PET is the amount of water that *could* be evapotranspired if there was an unlimited supply of water in the soil. PET is higher in areas with higher temperatures, lower humidity, and higher wind speeds. The level of aridity is defined by the **Aridity Index** (AI) which is the amount of precipitation divided by the potential evapotranspiration
 
 **Aridity Index** = $AI = Precipitation / PET$ 
 
