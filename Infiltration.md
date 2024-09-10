@@ -1,4 +1,4 @@
-### [Freeze and Cherry 1979](https://fc79.gw-project.org/english/)*Free Textbook from the Groundwater Project*
+### [Freeze and Cherry 1979](https://fc79.gw-project.org/english/) *Free Textbook from the Groundwater Project*
 >"Groundwater **recharge** can be defined as the removal of water from the saturated zone across the water-table surface, together with the associated flow toward the water table within the saturated zone." p.211
 
 >"Groundwater **discharge** can be defined as the removal of water from the saturated zone across the water table surface, together with the associated flow toward the water table within the saturated zone." p.211
@@ -13,7 +13,7 @@
 
 If at anytime during a rainfall event the rate of rainfall exceeds the infiltration capacity, excess water will pond on the soil surface. Its is this ponded water that is available for *overland flow* to surface streams. p.211-212" 
 
-### [Groundwater in Our Water Cycle - Poeter et al., 2020](https://gw-project.org/books/groundwater-in-our-water-cycle/)*Free Textbook from the Groundwater Project*
+### [Groundwater in Our Water Cycle - Poeter et al., 2020](https://gw-project.org/books/groundwater-in-our-water-cycle/) *Free Textbook from the Groundwater Project*
 
 "In most cases, groundwater originates as precipitation that infiltrates at the ground surface and percolates down to the water table, which is a *conceptual* surface existing everywhere at some depth below the land surface. The depth of the water table varies from location to location. Its depth can be measured by drilling( or if water is close to the surface, digging)...The water surface in a lake or river becomes the water table where the land surface meets the edge of the lake or river. That is, the water surface along the shoreline extends beneath the land surface. Along the shoreline, water is generally flowing (discharging) from the land into the lake or river but, in some instances, the direction of flow is from the water body into the earth." p.3
 
