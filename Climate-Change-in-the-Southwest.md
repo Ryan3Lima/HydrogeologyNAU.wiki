@@ -27,7 +27,7 @@
 * The SW region is historically arid and marked by intense drought and precipitation episodes.
 * Climate change exacerbates these conditions, as increasing temperatures lead to hotter extreme heat events, drier soils, greater atmospheric evaporative demand, and reduced streamflow in major rivers such as the Colorado and Rio Grande.
 * Between 1913 and 2017, the annual average discharge from the Colorado River decreased by 9.3% for each degree C of warming. 
-* Since 2000, the Southwest has experienced an exceptional "megadrought"—an episode of intense aridity that persists for multiple decades—recognized as the driest 22-year period in 1,200 years. 
+* Since 2000, the Southwest has experienced an exceptional "megadrought"—an episode of intense aridity that persists for multiple decades—recognized as the driest 22-year period in 1,200 years. ([Gangopadhyay et al., 2022](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022GL098781); [Meko et al., 2022](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.12989))
 * Mountain snowpack is one of the most important sources of water in the Southwest, serving as a natural reservoir to supply water to drier, lower elevations for irrigated agricultural, municipal, and industrial uses and ecosystems
 * Over the last century, Observed declines in western snowpack have been predominantly driven by warming trends, leading to smaller snowpack volumes, higher-elevation snow lines, and earlier snowmelt. 
 * These processes are exacerbated by the deposition of dust and other light-absorbing particles on snowpack, which accelerates snowmelt. 
